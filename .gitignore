@@ -1,0 +1,58 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Environment Variables
+.env
+.env.local
+*.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads & Temp Files
+backend/uploads/
+backend/temp/
+backend/tmp/
+uploads/
+temp/
+tmp/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+
+# Coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# AI/ML Models
+*.pkl
+*.h5
+*.pt
+
+# Alembic
+alembic/versions/__pycache__/
+EOF
